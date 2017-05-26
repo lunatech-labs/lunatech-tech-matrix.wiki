@@ -6,7 +6,7 @@ Tech Matrix allows users to set their level of knowledge on the technologies the
 This information helps assert teams best suited for new projects, people able to give workshops, which technologies we have a gap in, etc.
 
 # Project Plan
-## MVP released - 26th of May -  <span style="color:green">**Released on time!**</span>
+## MVP released - 26th of May -  _Released on time!_
 * Add logging
 * Updated README on github
 * Update Confluence page
