@@ -15,7 +15,7 @@ This information helps assert teams best suited for new projects, people able to
 * Change level order on application
 * Tutorial for users
 
-## Next Release (1.0): 14th of July!
+## Release 1.0: 4th of August!
 * Change URL (to from 'techmatrix.lunate.ch' to 'techmatrix.lunatech.com')
 * Admin Module (to be defined later)
 * Use Bitbucket Git flow
