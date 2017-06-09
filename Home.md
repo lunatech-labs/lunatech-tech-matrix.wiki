@@ -18,6 +18,12 @@ This information helps assert teams best suited for new projects, people able to
 ## Release 1.0: 4th of August!
 * Change URL (to from 'techmatrix.lunate.ch' to 'techmatrix.lunatech.com')
 * Admin Module (to be defined later)
+  * Remove skill - Admin
+  * Remove tech - Admin
+  * Update tech name - Management
+  * Profile search - Management
+  * User CRUD - Management
+  * User access level (normal, management, admin) 
 * Use Bitbucket Git flow
 * Session timeout increase
 * UX improvements
